@@ -1,0 +1,18 @@
+{
+  "name": "Gomoku AI",
+  "short_name": "Gomoku AI",
+  "description": "Gomoku (five in a row) on a 15 × 15 board in your browser. Play black or white against a built-in pattern engine or any OpenAI-compatible AI model — every AI point is validated against the empty intersections before the stone lands.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5eddf",
+  "theme_color": "#8a4a22",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
